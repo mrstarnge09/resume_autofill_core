@@ -1,5 +1,7 @@
 # Resume Autofill Core
 
+![Resume Autofill Core](assets/resume_autofill_linkedin_cover.png)
+
 Modular Python job discovery and Gemini-assisted Playwright form autofill toolkit.
 
 ---
