@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-autofill-core"
+version = "1.0.0"
+description = "Modular Python job permutation matrix & Gemini-assisted Playwright form autofill tool."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.40",
+    "google-genai>=1.0",
+]
+
+[project.scripts]
+resume-autofill = "resume_autofill.main:run_cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]

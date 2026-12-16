@@ -1,0 +1,43 @@
+{
+  "resume_file": "resume.docx",
+  "profile": {
+    "name": "Your Name",
+    "first_name": "Your",
+    "last_name": "Name",
+    "headline": "Software / ML Engineer",
+    "dob": "YYYY-MM-DD",
+    "location": "City, State, Country",
+    "city": "City",
+    "state": "State",
+    "country": "Country",
+    "postal_code": "000000",
+    "origin": "",
+    "phone": "+1-000-000-0000",
+    "email": "you@example.com",
+    "linkedin": "https://www.linkedin.com/in/your-profile/",
+    "github": "https://github.com/your-username",
+    "willing_to_relocate_worldwide": true,
+    "remote_friendly": true,
+    "education": [
+      {
+        "degree": "Bachelor of Science / Computer Applications",
+        "institution": "Your University",
+        "period": "2023-2026",
+        "cgpa": ""
+      }
+    ],
+    "certifications": [],
+    "skills": [
+      "Python",
+      "SQL",
+      "Scikit-learn",
+      "Pandas",
+      "Gemini API"
+    ],
+    "projects": [],
+    "connections_and_alumni": {
+      "connections_1st": [],
+      "alumni_org": "Your University"
+    }
+  }
+}
